@@ -1,0 +1,14 @@
+unstructured[all-docs]
+langchain
+langchain-community
+langchain-core
+langchain-huggingface
+langchain-chroma
+chromadb
+huggingface-hub
+sentence-transformers
+transformers
+groq
+python-dotenv
+jupyter
+ipykernel
